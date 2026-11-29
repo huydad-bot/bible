@@ -147,4 +147,13 @@ window.SONG_LIST = [
   { n: 704, title: '에벤에셀 하나님', key: 'A', tune: '홍정식' },
   { n: 718, title: '예수가 좋다오', key: 'A', tune: '김석균' },
   { n: 721, title: '오직 주만이', key: 'A', tune: '이유정' },
+  { n: 726, title: '우물가의 여인처럼', key: 'A', tune: 'Richard Blanchard' },
+  { n: 728, title: '은혜로다', key: 'A', tune: '심형진' },
+  { n: 730, title: '이 산지를 내게 주소서', key: 'A', tune: '홍진호' },
+  { n: 733, title: '임재', key: 'A', tune: '조영준' },
+  { n: 734, title: '전능하신 나의 주 하나님은', key: 'A', tune: 'Alda Celia' },
+  { n: 737, title: '주가 보이신 생명의 길', key: 'A', tune: '박정은' },
+  { n: 739, title: '주께 가오니', key: 'A', tune: 'Geoff Bullock' },
+  { n: 745, title: '주님 큰 영광 받으소서', key: 'A', tune: 'Chris Bowater' },
+  { n: 751, title: '주만 바라 볼찌라', key: 'A', tune: '박성호' },
 ];
