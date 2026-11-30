@@ -156,4 +156,12 @@ window.SONG_LIST = [
   { n: 739, title: '주께 가오니', key: 'A', tune: 'Geoff Bullock' },
   { n: 745, title: '주님 큰 영광 받으소서', key: 'A', tune: 'Chris Bowater' },
   { n: 751, title: '주만 바라 볼찌라', key: 'A', tune: '박성호' },
+  { n: 756, title: '지금은 엘리야 때처럼', key: 'A', tune: 'Robin Mark' },
+  { n: 757, title: '찬양이 언제나 넘치면', key: 'A', tune: '김석균' },
+  { n: 758, title: '찬양하세', key: 'A', tune: 'Danny Reed' },
+  { n: 764, title: '하나님은 우리의 피난처가 되시며', key: 'A', tune: 'Stephen Hah' },
+  { n: 765, title: '하나님의 독생자', key: 'A', tune: 'Gloria & William J. Gaither' },
+  { n: 770, title: '해 같이 빛나리', key: 'A', tune: '김석균' },
+  { n: 776, title: '믿음이 없이는', key: 'Ab', tune: '장진숙' },
+  { n: 790, title: '내일 일은 난 몰라요', key: 'Bb', tune: 'Ira F. Stanphill' },
 ];
